@@ -86,9 +86,9 @@
 
 ## 文件
 
-- 锚点器件图：[`Hardware/diagrams/anchor-component-flow.png`](../diagrams/anchor-component-flow.png)
-- 目标器件图：[`Hardware/diagrams/target-component-flow.png`](../diagrams/target-component-flow.png)
-- 生成脚本：[`Hardware/diagrams/render_component_flow.py`](../diagrams/render_component_flow.py)
-- 功能叙事版：[`Hardware/notes/2026-11-24-circuit-flow.md`](2026-11-24-circuit-flow.md)
+- 锚点器件图：[`Hardware/uwb-node-board/v1.0/diagrams/anchor-component-flow.png`](../diagrams/anchor-component-flow.png)
+- 目标器件图：[`Hardware/uwb-node-board/v1.0/diagrams/target-component-flow.png`](../diagrams/target-component-flow.png)
+- 生成脚本：[`Hardware/uwb-node-board/v1.0/diagrams/render_component_flow.py`](../diagrams/render_component_flow.py)
+- 功能叙事版：[`Hardware/uwb-node-board/v1.0/notes/2026-11-24-circuit-flow.md`](2026-11-24-circuit-flow.md)
 
 > 说明：图中每个实线框是一个器件；虚线框只是分组。网络名画在连线上，不单独占框。

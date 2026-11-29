@@ -67,7 +67,7 @@
 
 ### P1-3　入口无 ESD / 保险丝 / 反接保护
 - **位置**：CN1、CN2、UWB 侧 3V3
-- **依据**：`Hardware/notes/2026-11-23-components.md:118` 明确"3.3V 端口建议 ESD"
+- **依据**：`Hardware/uwb-node-board/v1.0/notes/2026-11-23-components.md:118` 明确"3.3V 端口建议 ESD"
 - **后果**：车上有电机与长线缆，人体/线缆 ESD 直接打 F103 与 BU03
 - **改法**：CN1/CN2 的 VIN + UART 各 1 个 TVS（如 SMF5.0A + ESD 阵列），3V3 出口 1 个；成本 <1 元
 - **验收**：BOM 中出现 TVS/ESD 器件位号
@@ -108,7 +108,7 @@
 
 ### P2-3　UWB 模组 3V3 去耦偏弱
 - **位置**：U2 pad 5/6/7 由一块 200 × 143 mil（5.1 × 3.6 mm）3V3 铜皮供电；最近去耦 C15/C16 距 **3.5 mm**，其余 3V3 电容都在 13 mm 外
-- **依据**：`Hardware/notes/2026-11-23-ranging-architecture.md:126` BU03 启动瞬时 176 mA；同文要求 DC-DC 纹波 ≤30 mV
+- **依据**：`Hardware/uwb-node-board/v1.0/notes/2026-11-23-ranging-architecture.md:126` BU03 启动瞬时 176 mA；同文要求 DC-DC 纹波 ≤30 mV
 - **改法**：C15/C16 至少一颗换 10 µF 并挪到 2 mm 内，再加 100 nF 贴着 pad 5
 - **验收**：UWB 发射瞬间 3V3 纹波 ≤30 mV（示波器 20 MHz 带宽）
 
@@ -208,7 +208,7 @@
 
 ## 8. 本次未覆盖
 
-- **IMU 放置**：本板**没有 IMU**（无加速度计器件、无对应 I²C/SPI 网络，SDA/SCL 只接 OLED）。IMU 属主控板（`Hardware/notes/2026-11-28-main-controller-functions.md`）。主控板 PCB2 现为空板，等它开画后另做一份同格式评审。
+- **IMU 放置**：本板**没有 IMU**（无加速度计器件、无对应 I²C/SPI 网络，SDA/SCL 只接 OLED）。IMU 属主控板（`Hardware/main-controller/v1.0/notes/2026-11-28-main-controller-functions.md`）。主控板 PCB2 现为空板，等它开画后另做一份同格式评审。
 - 固件、UWB 解算、机械外壳、EMC 实测、热仿真。
 - 丝印/装配图/DFM 细则（P3 级，未逐条列）。
 
@@ -218,8 +218,8 @@
 
 把上面这批实测数据喂进 low-power-iot-hardware-design 的布局规划器，得到一个可离线打开的单文件页面，用来试摆、看拥挤度和问题清单。
 
-- 输入：`Hardware/diagrams/node-board-layout-project.json`（14 主件、23 卫星件、23 组网络、4 个 M3 孔，坐标由嘉立创 EDA 实读换算成 mm）
-- 页面：`Hardware/diagrams/node-board-layout-project-layout.html`（1.05 MB，双击即开，不联网）
+- 输入：`Hardware/uwb-node-board/v1.0/diagrams/node-board-layout-project.json`（14 主件、23 卫星件、23 组网络、4 个 M3 孔，坐标由嘉立创 EDA 实读换算成 mm）
+- 页面：`Hardware/uwb-node-board/v1.0/diagrams/node-board-layout-project-layout.html`（1.05 MB，双击即开，不联网）
 - 用法：打开 → 点左上「载入初始布局」→ 评估面板读六项指标、问题面板按 P0–P3 看 → 拖动试摆 → 导出布局 JSON / 位置表 CSV / 板框 DXF
 - 初始摆位读数：总线长 602.8 mm（良好）、交叉 24（留意）、拥挤度峰值 80%（留意）、关键网络 14 项超限、出线压力 U1 上侧 12 根线（需处理）、层数建议 2 层
 

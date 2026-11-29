@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """按当前装配表位号生成车载锚点/目标标签流程图。每个实线框 = 一个器件；虚线框只做分组。"""
 import os, sys
-sys.path.insert(0, r"D:/项目资料/自主跟随小车/Hardware/diagrams")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw
 from render_circuit_flow import (
     W, BG, INK, MUTED, POWER, SIGNAL, RF, GRAY,
@@ -9,7 +9,7 @@ from render_circuit_flow import (
     draw_box, arrow, label, section, header, footer, font, dashed_line,
 )
 
-OUT = r"D:/项目资料/自主跟随小车/Hardware/diagrams"
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 
 

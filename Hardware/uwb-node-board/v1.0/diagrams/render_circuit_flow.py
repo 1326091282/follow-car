@@ -2,7 +2,7 @@
 from PIL import Image, ImageDraw, ImageFont
 import os, math
 
-OUT = r"D:/项目资料/自主跟随小车/Hardware/diagrams"
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 
 W, H_ANCHOR, H_TARGET = 2200, 1450, 1540

@@ -120,12 +120,12 @@ flowchart LR
 
 - 规格 [#1](https://github.com/1326091282/follow-car/issues/1)：电源树、CN1 pinout、D1 位置、PB14 角色、H2-1 NC、OLED 软 I2C、按键到 GND、PA1 分压、U3 buck-boost。
 - 实施票 [#2 T1a](https://github.com/1326091282/follow-car/issues/2)：把本图的流程落到最终原理图/PCB/BOM 矩阵；本图不替代 T1a 的设计评审。
-- 元件依据：[`Hardware/notes/2026-11-23-components.md`](2026-11-23-components.md)；测距/几何依据：[`Hardware/notes/2026-11-23-ranging-architecture.md`](2026-11-23-ranging-architecture.md)。
+- 元件依据：[`Hardware/uwb-node-board/v1.0/notes/2026-11-23-components.md`](2026-11-23-components.md)；测距/几何依据：[`Hardware/uwb-node-board/v1.0/notes/2026-11-23-ranging-architecture.md`](2026-11-23-ranging-architecture.md)。
 
 ## 文件
 
-- 锚点图：[`Hardware/diagrams/anchor-circuit-flow.png`](../diagrams/anchor-circuit-flow.png)
-- 目标图：[`Hardware/diagrams/target-circuit-flow.png`](../diagrams/target-circuit-flow.png)
-- 生成脚本：[`Hardware/diagrams/render_circuit_flow.py`](../diagrams/render_circuit_flow.py)
+- 锚点图：[`Hardware/uwb-node-board/v1.0/diagrams/anchor-circuit-flow.png`](../diagrams/anchor-circuit-flow.png)
+- 目标图：[`Hardware/uwb-node-board/v1.0/diagrams/target-circuit-flow.png`](../diagrams/target-circuit-flow.png)
+- 生成脚本：[`Hardware/uwb-node-board/v1.0/diagrams/render_circuit_flow.py`](../diagrams/render_circuit_flow.py)
 
 > 注：图中“3V3 电源轨（板内）”是每块板自己的 3.3 V 轨；锚点与目标标签之间只有 CH9 空口，没有 3.3 V 或 UART 连线。

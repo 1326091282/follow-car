@@ -68,7 +68,7 @@ UWB 跟随小车的硬件上下文术语。只记录已经达成共识、会影�
 
 ### population matrix
 
-同一块 PCB 上，按角色决定哪些器件装、哪些不装的矩阵。V1 用它实现“同一块板，两种 BOM”。具体位号见 [POPULATION-MATRIX.md](POPULATION-MATRIX.md)。
+同一块 PCB 上，按角色决定哪些器件装、哪些不装的矩阵。V1 用它实现“同一块板，两种 BOM”。具体位号见 [POPULATION-MATRIX.md](uwb-node-board/v1.0/POPULATION-MATRIX.md)。
 
 ### 目标标签 variant
 

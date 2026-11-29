@@ -171,9 +171,9 @@
 
 ## 功能逻辑图（XMind）
 
-- `Hardware/diagrams/main-controller-functions.xmind`：可直接用 XMind 打开
-- `Hardware/notes/2026-11-28-main-controller-functions.md`：同一份内容的 Markdown 大纲
-- `Hardware/diagrams/main-controller-functions.opml`：XMind 打不开 .xmind 时的导入备份
+- `Hardware/main-controller/v1.0/diagrams/main-controller-functions.xmind`：可直接用 XMind 打开
+- `Hardware/main-controller/v1.0/notes/2026-11-28-main-controller-functions.md`：同一份内容的 Markdown 大纲
+- `Hardware/main-controller/v1.0/diagrams/main-controller-functions.opml`：XMind 打不开 .xmind 时的导入备份
 
 ## 来源
 
