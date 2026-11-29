@@ -1,0 +1,12 @@
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const out = {};
+await eda.dmt_EditorControl.openDocument('104cd0a593dba7b7');
+await sleep(2000);
+const f = await eda.sch_ManufactureData.getNetlistFile('check_netlist', 'Protel2');
+out.net = f ? { name: f.name, size: f.size } : null;
+if (f) out.saved = await eda.sys_FileSystem.saveFileToFileSystem('D:/Software/嘉立创EDA/projects/UWB跟随小车/export/check_netlist.net', f, 'check_netlist.net', true);
+await sleep(1000);
+const d = await eda.sch_Drc.check(true, false, true);
+const arr = Array.isArray(d) ? d : (d && d.value) || [];
+out.drc = arr.map((g) => ({ name: g.name, n: (g.list || []).length, sub: (g.list || []).map((s) => s.name) }));
+return out;

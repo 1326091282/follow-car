@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"designators":["C1","C10","C11","C12","C13","C14","C15","C16","C2","C3","C4","C5","C6","C7","C8","C9","D1","J1","J2","J3","LED1","R1","R2","R3","R4","R5","SW1","U1","U2","U3","Y1"],"compCount":31,"wires":106,"info":{"friendlyName":"UWB跟随小车","name":"/UWB跟随小车","uuid":"7bd949aad39c40ee7b5fa2cbd1d10fd72cba8e36f50c9d020081c6b145bf991a"},"saved":true},"logs":[],"durationMs":5314}

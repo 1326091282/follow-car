@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"polls":["running:2","running:3","running:5","running:6","running:7","running:9","running:12","running:13","running:15","running:16","running:18","running:20","running:20","running:22","running:25","running:26","running:28","running:29","running:30","running:33","running:34","running:35","running:37","running:39","running:40"],"drc":[{"name":"Connection Error","count":2}],"lines":500,"vias":33},"logs":[],"durationMs":101622}

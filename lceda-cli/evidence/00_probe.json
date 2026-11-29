@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"client":true,"halfOffline":true,"version":"4.1.105","project":{"uuid":"9477a64455b4a0f1dd2716ff678de82be7ff39c3166c3822e27c7f5566cbbee0","friendlyName":"UWB跟随小车","name":"/UWB跟随小车","description":""},"data":[{"name":"UWB标签","pcb":"8e8b7627eea1c36c","schematics":[{"name":"Schematic1","pages":[{"name":"P1","uuid":"104cd0a593dba7b7"}]}]},{"name":"Panel1","schematics":[]}],"projectsPaths":[],"edaPath":""},"logs":[],"durationMs":59}

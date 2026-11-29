@@ -1,0 +1,12 @@
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const D = 'D:/Software/嘉立创EDA/projects/UWB跟随小车/export/';
+await eda.dmt_EditorControl.openDocument('104cd0a593dba7b7');
+await sleep(3000);
+const out = {};
+const png = await eda.sch_ManufactureData.getPngFile('UWB标签_原理图', { width: 2400 });
+out.png = { size: png.size, saved: await eda.sys_FileSystem.saveFileToFileSystem(D + 'UWB标签_原理图.png', png, 'UWB标签_原理图.png', true) };
+const csv = await eda.sch_ManufactureData.getBomFile('UWB标签_BOM', 'csv');
+out.csv = { size: csv.size, saved: await eda.sys_FileSystem.saveFileToFileSystem(D + 'UWB标签_BOM.csv', csv, 'UWB标签_BOM.csv', true) };
+const xls = await eda.sch_ManufactureData.getBomFile('UWB标签_BOM', 'xlsx');
+out.xlsx = { size: xls.size, saved: await eda.sys_FileSystem.saveFileToFileSystem(D + 'UWB标签_BOM.xlsx', xls, 'UWB标签_BOM.xlsx', true) };
+return out;

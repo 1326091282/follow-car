@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"polls":["running:52","running:53","running:56","running:59","running:62","running:64","running:66","running:68","running:72","running:73","running:76","running:78","running:80","running:83","running:85","running:86","running:88","running:90","running:92","running:93","running:95","running:96","running:96","running:98","running:99","completed:100"],"drc":[{"name":"Clearance Error","count":6,"sub":["Track to Track","Track to Via","Hole to Track","Via to Via","Hole to Hole","Hole to Via"]}],"lines":523,"vias":60},"logs":[],"durationMs":129897}

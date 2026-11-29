@@ -1,0 +1,15 @@
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const out = {};
+const safe = async (k, fn) => { try { out[k] = await fn(); } catch (e) { out[k] = 'ERR: ' + String(e && e.message ? e.message : e); } };
+await eda.dmt_EditorControl.openDocument('8e8b7627eea1c36c');
+await sleep(1200);
+const probe = (obj, names) => names.map((n) => { try { return n + ':' + typeof obj[n]; } catch (e) { return n + ':ERR'; } });
+out.pcbDoc = probe(eda.pcb_Document, ['importChanges', 'exportSes', 'importSes', 'save', 'getBoardOutline', 'setBoardOutline', 'createBoardOutline', 'autoRoute', 'autoPlace', 'startJob', 'getJobState', 'getJobSnapshot', 'importAutoLayout', 'importAutoRoute', 'getAll', 'getNetlist', 'exportNetlist', 'updatePcb']);
+out.pcbNet = probe(eda.pcb_Net, ['getAll', 'getAllNets', 'getNet', 'getAllPrimitiveId']);
+await safe('compCount', async () => (await eda.pcb_PrimitiveComponent.getAll()).length);
+await safe('padCount', async () => (await eda.pcb_PrimitivePad.getAll()).length);
+await safe('lineCount', async () => (await eda.pcb_PrimitiveLine.getAll()).length);
+await safe('layerList', async () => (await eda.pcb_Layer.getAllLayers()).map((l) => l.name + '/' + l.id).slice(0, 40));
+await safe('netCount', async () => (await eda.pcb_Net.getAllNets()).length);
+await safe('nets', async () => (await eda.pcb_Net.getAllNets()).slice(0, 8).map((n) => n.name || n));
+return out;

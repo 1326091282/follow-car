@@ -6,8 +6,14 @@
 
 | 路径 | 说明 |
 | --- | --- |
+| `Hardware/` | 硬件资料：节点板 V1.0 设计记录、装配矩阵、布局评审基线、主控选型/引脚笔记、框图与生成脚本 |
+| `Hardware/GLOSSARY.md` | 硬件上下文术语表 |
+| `lceda-cli/` | 嘉立创 EDA 自动化脚本与设计过程证据（V1.0 板） |
 | `docs/` | 项目文档 |
 | `docs/agents/workspace.yaml` | 协作插件生成的工作区配置（后端选择），随仓库共享 |
+| `docs/archive/` | 已被取代的方案/草案，仅作决策记录 |
+| `GLOSSARY-MAP.md` | multi-context 术语入口 |
+| `mattskills-使用总结.md` / `.xmind` | mattskills 工作流使用笔记 |
 | `scripts/` | 辅助脚本 |
 | `scripts/gh-auth-login.sh` | 一次性 GitHub CLI 登录向导（带系统代理自动探测） |
 
@@ -24,4 +30,6 @@
 
 ## 现状
 
-仓库目前只包含文档与辅助脚本，小车本体代码、硬件资料待补充。
+- 节点板 V1.0：已投板（2026-11-28），待回板；设计档案与问题表见 GitHub [#1 UWB 节点板 V1 设计](https://github.com/1326091282/follow-car/issues/1)。
+- 主控板 V1：选型完成（STM32F407VGT6），原理图未开始；设计任务见 GitHub [#12 主控板 V1 设计](https://github.com/1326091282/follow-car/issues/12)。
+- 议题只保留以上两张硬件设计票；后续按实际出现的问题再开票，不再按打样/bring-up/验收阶段拆票。

@@ -1,0 +1,11 @@
+const s = (f) => String(f).slice(0, 300);
+const out = {};
+out.rt_exportImage = s(eda.pcb_RayTracerEngine.exportImage);
+out.rt_init = s(eda.pcb_RayTracerEngine.init);
+out.rt_setRender = s(eda.pcb_RayTracerEngine.setRenderConfigurations);
+out.md_getPdfFile = s(eda.pcb_ManufactureData.getPdfFile);
+out.md_getGerberFile = s(eda.pcb_ManufactureData.getGerberFile);
+out.md_getPnp = s(eda.pcb_ManufactureData.getPickAndPlaceFile);
+out.md_keys = Object.getOwnPropertyNames(Object.getPrototypeOf(eda.pcb_ManufactureData));
+out.rt_keys = Object.getOwnPropertyNames(Object.getPrototypeOf(eda.pcb_RayTracerEngine));
+return out;

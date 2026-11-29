@@ -1,0 +1,11 @@
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const LIB = '0819f05c4eef4c71ace90d822a990e87';
+await eda.dmt_EditorControl.openDocument('104cd0a593dba7b7');
+await sleep(1500);
+const lib = { libraryType: '3', libraryUuid: LIB, uuid: '4b872d674c0b4b0e8ede0a73cf1a0316' };
+const c = await eda.sch_PrimitiveComponent.create(lib, 0, 0, undefined, 0, false, false, false);
+const id = c && c.getState_PrimitiveId();
+const info = c ? { id, name: c.getState_Name && c.getState_Name(), des: c.getState_Designator && c.getState_Designator(), x: c.getState_X(), y: c.getState_Y() } : null;
+await sleep(1500);
+await eda.sch_Document.save();
+return { created: !!c, info };

@@ -1,0 +1,16 @@
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const out = {};
+const g = async (k, fn) => { try { out[k] = await fn(); } catch (e) { out[k] = 'ERR ' + String(e && e.message ? e.message : e); } };
+await eda.dmt_EditorControl.openDocument('8e8b7627eea1c36c');
+await sleep(800);
+const comps = await eda.pcb_PrimitiveComponent.getAll();
+out.comps = comps.map((c) => { const o = { id: c.getState_PrimitiveId(), des: c.getState_Designator() }; for (const m of ['getState_Layer', 'getState_X', 'getState_Y', 'getState_Rotation', 'getState_BoundingBox', 'getState_Width', 'getState_Height']) { try { const v = c[m](); if (v !== undefined) o[m.replace('getState_', '').toLowerCase()] = v; } catch (e) {} } return o; });
+const pads = await eda.pcb_PrimitivePad.getAll();
+out.padSample = pads.slice(0, 2).map((p) => { const o = {}; for (const k of Object.getOwnPropertyNames(Object.getPrototypeOf(p))) { if (/^getState_/.test(k)) { try { o[k] = p[k](); } catch (e) {} } } return o; });
+out.pads = pads.map((p) => ({ n: p.getState_Number ? p.getState_Number() : null, net: p.getState_Net ? p.getState_Net() : null, x: p.getState_X(), y: p.getState_Y(), layer: p.getState_Layer(), comp: p.getState_ComponentDesignator ? p.getState_ComponentDesignator() : (p.getState_ParentPrimitiveId ? p.getState_ParentPrimitiveId() : null) }));
+await g('regions', async () => (await eda.pcb_PrimitiveRegion.getAll()).length);
+await g('polygons', async () => (await eda.pcb_PrimitivePolyline.getAll()).length);
+await g('vias', async () => (await eda.pcb_PrimitiveVia.getAll()).length);
+await g('pours', async () => (await eda.pcb_PrimitivePour.getAll()).length);
+await g('prims', async () => (await eda.pcb_Primitive.getAll()).length);
+return out;

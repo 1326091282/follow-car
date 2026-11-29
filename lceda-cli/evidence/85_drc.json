@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"sig":"async check(t=!0,i=!1,n=!1){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.PCB_Drc.check\",{strict:t,userInterface:i,includeVerboseError:n})}","groups":[{"name":"Connection Error","count":1,"sample":["3V3"]},{"name":"Netlist Error","count":1,"sample":["Netlist Error"]}]},"logs":[],"durationMs":9758}

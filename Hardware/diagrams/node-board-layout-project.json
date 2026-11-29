@@ -1,0 +1,1675 @@
+{
+ "version": 1,
+ "name": "UWB 标签节点板 V1.0",
+ "_comment": "由嘉立创 EDA 实读数据生成（2026-11-28）：41 器件、28 网络、板框 40.0x59.9 mm。主件尺寸取封装标称值，片阻片容按 0603；R/C/Y1 全部 pinned，页面打开即当前真实摆位。引脚组按网络自动归组，pos 为均值近似。此页用于对比摆法与看拥挤度，不替代 EDA 出图。",
+ "board": {
+  "outline": {
+   "type": "rect",
+   "w": 40.0,
+   "h": 59.9,
+   "corner_r": 4.0
+  },
+  "layers": 2,
+  "thickness": 1.6,
+  "track": 0.15,
+  "space": 0.15,
+  "via_d": 0.45,
+  "two_sided": true,
+  "holes": [
+   {
+    "x": 3.94,
+    "y": 56.01,
+    "d": 3.2
+   },
+   {
+    "x": 36.02,
+    "y": 56.14,
+    "d": 3.2
+   },
+   {
+    "x": 4.26,
+    "y": 3.94,
+    "d": 3.2
+   },
+   {
+    "x": 36.0,
+    "y": 4.07,
+    "d": 3.2
+   }
+  ],
+  "keepouts": [],
+  "mask": "green"
+ },
+ "parts": [
+  {
+   "ref": "U1",
+   "role": "mcu",
+   "label": "STM32F103C8T6",
+   "display_name": "STM32F103C8T6",
+   "w": 7.0,
+   "h": 7.0,
+   "z": 1.6,
+   "shape": "qfn",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "3V3",
+     "side": "N",
+     "pos": 0.379,
+     "count": 5
+    },
+    {
+     "id": "HSE_IN",
+     "side": "N",
+     "pos": 0.393,
+     "count": 1
+    },
+    {
+     "id": "HSE_OUT",
+     "side": "N",
+     "pos": 0.464,
+     "count": 1
+    },
+    {
+     "id": "NRST",
+     "side": "N",
+     "pos": 0.536,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "N",
+     "pos": 0.446,
+     "count": 4
+    },
+    {
+     "id": "WS_LED",
+     "side": "E",
+     "pos": 0.107,
+     "count": 1
+    },
+    {
+     "id": "SPI_CSN",
+     "side": "E",
+     "pos": 0.179,
+     "count": 1
+    },
+    {
+     "id": "SPI_CLK",
+     "side": "E",
+     "pos": 0.25,
+     "count": 1
+    },
+    {
+     "id": "SPI_MISO",
+     "side": "E",
+     "pos": 0.322,
+     "count": 1
+    },
+    {
+     "id": "SPI_MOSI",
+     "side": "E",
+     "pos": 0.393,
+     "count": 1
+    },
+    {
+     "id": "UWB_IRQ",
+     "side": "E",
+     "pos": 0.464,
+     "count": 1
+    },
+    {
+     "id": "UWB_RSTN",
+     "side": "E",
+     "pos": 0.536,
+     "count": 1
+    },
+    {
+     "id": "UWB_WAKEUP",
+     "side": "E",
+     "pos": 0.679,
+     "count": 1
+    },
+    {
+     "id": "SDA",
+     "side": "S",
+     "pos": 0.893,
+     "count": 1
+    },
+    {
+     "id": "SCL",
+     "side": "S",
+     "pos": 0.821,
+     "count": 1
+    },
+    {
+     "id": "KEY",
+     "side": "S",
+     "pos": 0.678,
+     "count": 1
+    },
+    {
+     "id": "UART_TX",
+     "side": "S",
+     "pos": 0.536,
+     "count": 1
+    },
+    {
+     "id": "UART_RX",
+     "side": "S",
+     "pos": 0.464,
+     "count": 1
+    },
+    {
+     "id": "SWDIO",
+     "side": "S",
+     "pos": 0.25,
+     "count": 1
+    },
+    {
+     "id": "SWCLK",
+     "side": "W",
+     "pos": 0.893,
+     "count": 1
+    },
+    {
+     "id": "BOOT0",
+     "side": "W",
+     "pos": 0.393,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 20.45,
+    "y": 30.1,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "U2",
+   "role": "rf_module",
+   "label": "BU03 DW3000",
+   "display_name": "BU03 DW3000",
+   "w": 13.0,
+   "h": 23.0,
+   "z": 2.5,
+   "shape": "module",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "UWB_WAKEUP",
+     "side": "W",
+     "pos": 0.708,
+     "count": 1
+    },
+    {
+     "id": "UWB_RSTN",
+     "side": "W",
+     "pos": 0.647,
+     "count": 1
+    },
+    {
+     "id": "3V3",
+     "side": "W",
+     "pos": 0.464,
+     "count": 3
+    },
+    {
+     "id": "GND",
+     "side": "E",
+     "pos": 0.447,
+     "count": 3
+    },
+    {
+     "id": "SPI_CSN",
+     "side": "E",
+     "pos": 0.342,
+     "count": 1
+    },
+    {
+     "id": "SPI_MOSI",
+     "side": "E",
+     "pos": 0.403,
+     "count": 1
+    },
+    {
+     "id": "SPI_MISO",
+     "side": "E",
+     "pos": 0.464,
+     "count": 1
+    },
+    {
+     "id": "SPI_CLK",
+     "side": "E",
+     "pos": 0.525,
+     "count": 1
+    },
+    {
+     "id": "UWB_IRQ",
+     "side": "E",
+     "pos": 0.647,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 20.07,
+    "y": 51.82,
+    "rot": 0,
+    "side": "top"
+   },
+   "keepout": {
+    "N": 0,
+    "S": 3,
+    "E": 3,
+    "W": 3
+   }
+  },
+  {
+   "ref": "U5",
+   "role": "dcdc",
+   "label": "TPS63802",
+   "display_name": "TPS63802",
+   "w": 3.0,
+   "h": 2.0,
+   "z": 0.8,
+   "shape": "dfn",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "VIN",
+     "side": "N",
+     "pos": 0.5,
+     "count": 2
+    },
+    {
+     "id": "$1N602",
+     "side": "N",
+     "pos": 0.225,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "W",
+     "pos": 0.592,
+     "count": 3
+    },
+    {
+     "id": "$1N603",
+     "side": "S",
+     "pos": 0.225,
+     "count": 1
+    },
+    {
+     "id": "3V3",
+     "side": "S",
+     "pos": 0.225,
+     "count": 1
+    },
+    {
+     "id": "PG",
+     "side": "S",
+     "pos": 0.775,
+     "count": 1
+    },
+    {
+     "id": "FB",
+     "side": "S",
+     "pos": 0.775,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 28.19,
+    "y": 9.52,
+    "rot": 90,
+    "side": "top"
+   },
+   "heat_mw": 150
+  },
+  {
+   "ref": "L1",
+   "role": "inductor",
+   "label": "2.2uH",
+   "display_name": "2.2uH",
+   "w": 2.0,
+   "h": 1.6,
+   "z": 1.0,
+   "shape": "inductor",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "$1N603",
+     "side": "E",
+     "pos": 0.5,
+     "count": 1
+    },
+    {
+     "id": "$1N602",
+     "side": "W",
+     "pos": 0.5,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 28.19,
+    "y": 13.08,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "Y1",
+   "role": "other",
+   "label": "8MHz HSE",
+   "display_name": "8MHz HSE",
+   "w": 5.0,
+   "h": 3.2,
+   "z": 1.0,
+   "shape": "module",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "HSE_IN",
+     "side": "N",
+     "pos": 0.09,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "N",
+     "pos": 0.5,
+     "count": 2
+    },
+    {
+     "id": "HSE_OUT",
+     "side": "S",
+     "pos": 0.91,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 20.07,
+    "y": 18.16,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "OLED1",
+   "role": "other",
+   "label": "0.96 OLED",
+   "display_name": "0.96 OLED",
+   "w": 27.8,
+   "h": 27.3,
+   "z": 3.5,
+   "shape": "module",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "GND",
+     "side": "W",
+     "pos": 0.5,
+     "count": 1
+    },
+    {
+     "id": "3V3",
+     "side": "W",
+     "pos": 0.5,
+     "count": 1
+    },
+    {
+     "id": "SCL",
+     "side": "E",
+     "pos": 0.5,
+     "count": 1
+    },
+    {
+     "id": "SDA",
+     "side": "E",
+     "pos": 0.5,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 20.07,
+    "y": 41.15,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "CN1",
+   "role": "connector",
+   "label": "5V/UART 4P",
+   "display_name": "5V/UART 4P",
+   "w": 8.0,
+   "h": 6.0,
+   "z": 2.0,
+   "shape": "fpc",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "VIN",
+     "side": "S",
+     "pos": 0.688,
+     "count": 1
+    },
+    {
+     "id": "UART_TX",
+     "side": "S",
+     "pos": 0.563,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "N",
+     "pos": 0.438,
+     "count": 3
+    },
+    {
+     "id": "UART_RX",
+     "side": "S",
+     "pos": 0.437,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 19.94,
+    "y": 3.17,
+    "rot": 0,
+    "side": "top"
+   },
+   "edge": true,
+   "edge_face": "S"
+  },
+  {
+   "ref": "CN2",
+   "role": "connector",
+   "label": "MX1.25 2P",
+   "display_name": "MX1.25 2P",
+   "w": 6.0,
+   "h": 8.0,
+   "z": 3.0,
+   "shape": "header",
+   "sides": [
+    "bottom"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "GND",
+     "side": "E",
+     "pos": 0.449,
+     "count": 3
+    },
+    {
+     "id": "$1N600",
+     "side": "W",
+     "pos": 0.651,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 18.54,
+    "y": 5.08,
+    "rot": 90,
+    "side": "bottom"
+   },
+   "edge": true,
+   "edge_face": "E"
+  },
+  {
+   "ref": "SW2",
+   "role": "button",
+   "label": "电源开关",
+   "display_name": "电源开关",
+   "w": 8.0,
+   "h": 4.0,
+   "z": 2.0,
+   "shape": "button",
+   "sides": [
+    "bottom"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "VIN",
+     "side": "N",
+     "pos": 0.219,
+     "count": 1
+    },
+    {
+     "id": "$1N600",
+     "side": "N",
+     "pos": 0.594,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "E",
+     "pos": 0.589,
+     "count": 4
+    }
+   ],
+   "placed": {
+    "x": 27.81,
+    "y": 2.41,
+    "rot": 180,
+    "side": "bottom"
+   },
+   "edge": true,
+   "edge_face": "N"
+  },
+  {
+   "ref": "H2",
+   "role": "connector",
+   "label": "SWD 4P",
+   "display_name": "SWD 4P",
+   "w": 10.2,
+   "h": 2.5,
+   "z": 8.5,
+   "shape": "header",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "3V3",
+     "side": "N",
+     "pos": 0.873,
+     "count": 1
+    },
+    {
+     "id": "SWDIO",
+     "side": "N",
+     "pos": 0.624,
+     "count": 1
+    },
+    {
+     "id": "SWCLK",
+     "side": "N",
+     "pos": 0.375,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "N",
+     "pos": 0.126,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 2.54,
+    "y": 26.67,
+    "rot": 90,
+    "side": "top"
+   },
+   "edge": true,
+   "edge_face": "N"
+  },
+  {
+   "ref": "U4",
+   "role": "button",
+   "label": "拨动开关",
+   "display_name": "拨动开关",
+   "w": 7.0,
+   "h": 3.0,
+   "z": 2.0,
+   "shape": "button",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "GND",
+     "side": "S",
+     "pos": 0.8,
+     "count": 1
+    },
+    {
+     "id": "KEY",
+     "side": "S",
+     "pos": 0.2,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 2.16,
+    "y": 43.05,
+    "rot": 90,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "NREST",
+   "role": "button",
+   "label": "复位键",
+   "display_name": "复位键",
+   "w": 4.0,
+   "h": 2.9,
+   "z": 2.0,
+   "shape": "button",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "NRST",
+     "side": "W",
+     "pos": 0.5,
+     "count": 1
+    },
+    {
+     "id": "GND",
+     "side": "E",
+     "pos": 0.5,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 8.64,
+    "y": 11.94,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "3V3",
+   "role": "led",
+   "label": "电源灯",
+   "display_name": "电源灯",
+   "w": 1.6,
+   "h": 0.8,
+   "z": 0.6,
+   "shape": "led",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "GND",
+     "side": "W",
+     "pos": 0.499,
+     "count": 1
+    },
+    {
+     "id": "$1N522",
+     "side": "E",
+     "pos": 0.499,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 19.68,
+    "y": 12.95,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "LED2",
+   "role": "led",
+   "label": "WS2812B",
+   "display_name": "WS2812B",
+   "w": 2.0,
+   "h": 2.0,
+   "z": 1.0,
+   "shape": "led",
+   "sides": [
+    "top"
+   ],
+   "placementRole": "main",
+   "pins": [
+    {
+     "id": "GND",
+     "side": "E",
+     "pos": 0.774,
+     "count": 1
+    },
+    {
+     "id": "WS_LED",
+     "side": "W",
+     "pos": 0.774,
+     "count": 1
+    },
+    {
+     "id": "VIN",
+     "side": "W",
+     "pos": 0.225,
+     "count": 1
+    }
+   ],
+   "placed": {
+    "x": 37.21,
+    "y": 36.96,
+    "rot": 270,
+    "side": "top"
+   }
+  }
+ ],
+ "nets": [
+  {
+   "name": "$1N600",
+   "class": "power",
+   "width": 1,
+   "pins": [
+    [
+     "CN2",
+     "$1N600"
+    ],
+    [
+     "SW2",
+     "$1N600"
+    ]
+   ]
+  },
+  {
+   "name": "$1N602",
+   "class": "power",
+   "width": 1,
+   "pins": [
+    [
+     "U5",
+     "$1N602"
+    ],
+    [
+     "L1",
+     "$1N602"
+    ]
+   ]
+  },
+  {
+   "name": "$1N603",
+   "class": "power",
+   "width": 1,
+   "pins": [
+    [
+     "U5",
+     "$1N603"
+    ],
+    [
+     "L1",
+     "$1N603"
+    ]
+   ]
+  },
+  {
+   "name": "3V3",
+   "class": "power",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "3V3"
+    ],
+    [
+     "U2",
+     "3V3"
+    ],
+    [
+     "U5",
+     "3V3"
+    ],
+    [
+     "OLED1",
+     "3V3"
+    ],
+    [
+     "H2",
+     "3V3"
+    ]
+   ]
+  },
+  {
+   "name": "HSE_IN",
+   "class": "clock",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "HSE_IN"
+    ],
+    [
+     "Y1",
+     "HSE_IN"
+    ]
+   ]
+  },
+  {
+   "name": "HSE_OUT",
+   "class": "clock",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "HSE_OUT"
+    ],
+    [
+     "Y1",
+     "HSE_OUT"
+    ]
+   ]
+  },
+  {
+   "name": "KEY",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "KEY"
+    ],
+    [
+     "U4",
+     "KEY"
+    ]
+   ]
+  },
+  {
+   "name": "NRST",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "NRST"
+    ],
+    [
+     "NREST",
+     "NRST"
+    ]
+   ]
+  },
+  {
+   "name": "SCL",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SCL"
+    ],
+    [
+     "OLED1",
+     "SCL"
+    ]
+   ]
+  },
+  {
+   "name": "SDA",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SDA"
+    ],
+    [
+     "OLED1",
+     "SDA"
+    ]
+   ]
+  },
+  {
+   "name": "SPI_CLK",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SPI_CLK"
+    ],
+    [
+     "U2",
+     "SPI_CLK"
+    ]
+   ]
+  },
+  {
+   "name": "SPI_CSN",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SPI_CSN"
+    ],
+    [
+     "U2",
+     "SPI_CSN"
+    ]
+   ]
+  },
+  {
+   "name": "SPI_MISO",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SPI_MISO"
+    ],
+    [
+     "U2",
+     "SPI_MISO"
+    ]
+   ]
+  },
+  {
+   "name": "SPI_MOSI",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SPI_MOSI"
+    ],
+    [
+     "U2",
+     "SPI_MOSI"
+    ]
+   ]
+  },
+  {
+   "name": "SWCLK",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SWCLK"
+    ],
+    [
+     "H2",
+     "SWCLK"
+    ]
+   ]
+  },
+  {
+   "name": "SWDIO",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "SWDIO"
+    ],
+    [
+     "H2",
+     "SWDIO"
+    ]
+   ]
+  },
+  {
+   "name": "UART_RX",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "UART_RX"
+    ],
+    [
+     "CN1",
+     "UART_RX"
+    ]
+   ]
+  },
+  {
+   "name": "UART_TX",
+   "class": "bus",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "UART_TX"
+    ],
+    [
+     "CN1",
+     "UART_TX"
+    ]
+   ]
+  },
+  {
+   "name": "UWB_IRQ",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "UWB_IRQ"
+    ],
+    [
+     "U2",
+     "UWB_IRQ"
+    ]
+   ]
+  },
+  {
+   "name": "UWB_RSTN",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "UWB_RSTN"
+    ],
+    [
+     "U2",
+     "UWB_RSTN"
+    ]
+   ]
+  },
+  {
+   "name": "UWB_WAKEUP",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "UWB_WAKEUP"
+    ],
+    [
+     "U2",
+     "UWB_WAKEUP"
+    ]
+   ]
+  },
+  {
+   "name": "VIN",
+   "class": "power",
+   "width": 1,
+   "pins": [
+    [
+     "U5",
+     "VIN"
+    ],
+    [
+     "CN1",
+     "VIN"
+    ],
+    [
+     "SW2",
+     "VIN"
+    ],
+    [
+     "LED2",
+     "VIN"
+    ]
+   ]
+  },
+  {
+   "name": "WS_LED",
+   "class": "misc",
+   "width": 1,
+   "pins": [
+    [
+     "U1",
+     "WS_LED"
+    ],
+    [
+     "LED2",
+     "WS_LED"
+    ]
+   ]
+  }
+ ],
+ "satellites": [
+  {
+   "ref": "C5",
+   "kind": "bulk",
+   "parent": [
+    "LED2",
+    "VIN"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "LED2",
+    "VIN"
+   ],
+   "placed": {
+    "x": 37.08,
+    "y": 33.02,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C2",
+   "kind": "dcdc_cap",
+   "parent": [
+    "U5",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U5",
+    "3V3"
+   ],
+   "placed": {
+    "x": 31.24,
+    "y": 9.65,
+    "rot": 270,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R8",
+   "kind": "pull",
+   "parent": [
+    "U2",
+    "UWB_IRQ"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U2",
+    "UWB_IRQ"
+   ],
+   "placed": {
+    "x": 30.73,
+    "y": 55.12,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C14",
+   "kind": "decoupling",
+   "parent": [
+    "U1",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U1",
+    "3V3"
+   ],
+   "placed": {
+    "x": 29.97,
+    "y": 22.73,
+    "rot": 90,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R1",
+   "kind": "pull",
+   "parent": [
+    "3V3",
+    "$1N522"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "3V3",
+    "$1N522"
+   ],
+   "placed": {
+    "x": 19.68,
+    "y": 10.79,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C9",
+   "kind": "decoupling",
+   "parent": [
+    "OLED1",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "OLED1",
+    "3V3"
+   ],
+   "placed": {
+    "x": 18.41,
+    "y": 36.83,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R6",
+   "kind": "divider",
+   "parent": [
+    "U5",
+    "FB"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U5",
+    "FB"
+   ],
+   "placed": {
+    "x": 29.84,
+    "y": 3.94,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R7",
+   "kind": "divider",
+   "parent": [
+    "U5",
+    "FB"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U5",
+    "FB"
+   ],
+   "placed": {
+    "x": 29.84,
+    "y": 5.84,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C13",
+   "kind": "decoupling",
+   "parent": [
+    "U1",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U1",
+    "3V3"
+   ],
+   "placed": {
+    "x": 27.56,
+    "y": 22.73,
+    "rot": 90,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C1",
+   "kind": "dcdc_cap",
+   "parent": [
+    "U5",
+    "VIN"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U5",
+    "VIN"
+   ],
+   "placed": {
+    "x": 25.15,
+    "y": 9.65,
+    "rot": 90,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C7",
+   "kind": "xtal_load",
+   "parent": [
+    "Y1",
+    "HSE_OUT"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "Y1",
+    "HSE_OUT"
+   ],
+   "placed": {
+    "x": 25.27,
+    "y": 18.03,
+    "rot": 270,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R3",
+   "kind": "pull",
+   "parent": [
+    "SW2",
+    "VIN"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "SW2",
+    "VIN"
+   ],
+   "placed": {
+    "x": 26.29,
+    "y": 5.84,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C10",
+   "kind": "decoupling",
+   "parent": [
+    "U1",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U1",
+    "3V3"
+   ],
+   "placed": {
+    "x": 26.54,
+    "y": 35.43,
+    "rot": 270,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R9",
+   "kind": "pull",
+   "parent": [
+    "U2",
+    "UWB_WAKEUP"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U2",
+    "UWB_WAKEUP"
+   ],
+   "placed": {
+    "x": 9.4,
+    "y": 56.64,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C15",
+   "kind": "decoupling",
+   "parent": [
+    "U2",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U2",
+    "3V3"
+   ],
+   "placed": {
+    "x": 9.4,
+    "y": 52.32,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C16",
+   "kind": "decoupling",
+   "parent": [
+    "U2",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U2",
+    "3V3"
+   ],
+   "placed": {
+    "x": 9.4,
+    "y": 50.04,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R2",
+   "kind": "pull",
+   "parent": [
+    "U4",
+    "KEY"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U4",
+    "KEY"
+   ],
+   "placed": {
+    "x": 8.0,
+    "y": 45.08,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C12",
+   "kind": "decoupling",
+   "parent": [
+    "U1",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U1",
+    "3V3"
+   ],
+   "placed": {
+    "x": 12.83,
+    "y": 27.3,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R5",
+   "kind": "pull",
+   "parent": [
+    "U1",
+    "BOOT0"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U1",
+    "BOOT0"
+   ],
+   "placed": {
+    "x": 12.83,
+    "y": 29.34,
+    "rot": 180,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C11",
+   "kind": "decoupling",
+   "parent": [
+    "U1",
+    "3V3"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "U1",
+    "3V3"
+   ],
+   "placed": {
+    "x": 15.62,
+    "y": 23.88,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "R4",
+   "kind": "pull",
+   "parent": [
+    "NREST",
+    "NRST"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "10k",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "NREST",
+    "NRST"
+   ],
+   "placed": {
+    "x": 13.97,
+    "y": 10.67,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C8",
+   "kind": "decoupling",
+   "parent": [
+    "NREST",
+    "NRST"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "NREST",
+    "NRST"
+   ],
+   "placed": {
+    "x": 13.97,
+    "y": 12.95,
+    "rot": 0,
+    "side": "top"
+   }
+  },
+  {
+   "ref": "C6",
+   "kind": "xtal_load",
+   "parent": [
+    "Y1",
+    "HSE_IN"
+   ],
+   "w": 1.6,
+   "h": 0.8,
+   "value": "100nF",
+   "pinned": true,
+   "placementRole": "satellite",
+   "placementParent": [
+    "Y1",
+    "HSE_IN"
+   ],
+   "placed": {
+    "x": 14.86,
+    "y": 18.03,
+    "rot": 90,
+    "side": "top"
+   }
+  }
+ ],
+ "rules": []
+}
